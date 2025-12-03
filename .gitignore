@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# WhatsApp Session Data (PENTING: Jangan di-upload!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Ngrok
+ngrok.exe
+ngrok
+
+# Environment variables
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*-old.*
+*-backup.*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Design files (opsional, bisa di-uncomment kalau mau di-upload)
+# public/Enhance UI Design/
+# public/Enhance UI Design (1)/
+# public/Enhance UI Design (2)/
